@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: 'Oswald', sans-serif;
+}
+
+p{
+    font-family: 'Raleway', sans-serif;
+}
+
+.wrapper{
+    width: 100%;
+    margin: auto;
+}
+
+/* (1) Header Area */
+.nav{
+    overflow: auto;
+    width: 85%;
+    margin: 1em auto;
+}
+
+.nav h1{
+    text-transform: uppercase;
+    width: 50%;
+    float: left;
+}
+
+.nav h1 a{
+    font-family: 'Oswald', sans-serif;
+    text-decoration: none;
+    color: black;
+}
+
+.nav ul{
+    width: 50%;
+    float: left;
+    text-align: right;
+    padding-top: 1em;
+}
+
+.nav ul li{
+    display: inline;
+    margin-left: 1em;
+}
+
+.nav ul a{
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    color: black;
+}
+
+/*  (2) Home Area */
+.home{
+    background-image: url('../images/home.jpg');
+    background-size: cover;
+    background-position:center;
+    position: relative;
+    width: 100%;
+    height: 700px;
+}
+
+.home-text{
+    position: absolute;
+    top: 5%;
+    left: 45%;
+}
+
+.home-text h2{
+    color: #fff;
+    font-size: 6em;
+    text-transform: uppercase;
+}
+
+.home-text h2 span{
+    color: #bcd3ff;
+}
+
+.home-text p{
+    color: #fff;
+    font-size: 1.5em;
+}
+
+.home a{
+    text-decoration: none;
+    display: inline-block;
+    padding: 1em;
+    background-color: #bcd3ff79;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    margin-top: 1em;
+}
+
+/* (3) Gallery Area */
+.gellary{
+    width: 85%;
+    margin: 4em auto;
+}
+
+.section-header{
+    text-align: center;
+}
+
+.section-header h2{
+    text-transform: uppercase;
+    color: #312a26;
+    font-size: 40px;
+}
+
+.gallery-image{
+    margin-top: 2em;
+    overflow: auto;
+}
+
+.gallery-items{
+    width: 32%;
+    float:left;
+    margin-right: 2%;
+    background-color: #ffffff;
+    border-radius: 10px; 
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1); 
+    overflow: hidden;  
+    padding-bottom: 20px;      
+    margin-bottom: 30px;
+}
+
+.gallery-item3{
+    margin-right: 0;
+}
+
+.gallery-items h3{
+    margin-left: 10px;
+}
+
+.gallery-items p{
+    margin-left: 10px;
+}
+
+.gallery-items img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* (4) Service Area */
+.service{
+    width: 85%;
+    margin: 4em auto;
+}
+
+.service-header{
+    text-align: center;
+}
+
+.service-header h2{
+    text-transform: uppercase;
+    color: #312a26;
+    font-size: 40px;
+}
+
+.service-image{
+    margin-top: 2em;
+    overflow: auto;
+}
+
+.service-items{
+    width: 32%;
+    float:left;
+    margin-right: 2%;
+    background-color: #f4f7f9;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1); 
+    overflow: hidden;  
+    padding-bottom: 20px;      
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.service-item3{
+    margin-right: 0;
+}
+
+.service-items img{
+   margin-top: 30px;
+    width: 150PX;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* (5) Contact Area */
+
+.contact{
+    width: 100%;
+    background-color: #eff1ff;
+}
+
+form {
+  max-width: 600px;    
+  margin: 0 auto;      
+  padding: 20px;
+}
+
+.form-group {
+  display: flex;       
+  flex-direction: column; 
+  text-align: left;    
+}
+
+
+label, input, textarea {
+  margin-bottom: 10px; 
+  width: 100%;         
+  padding: 10px;       
+  box-sizing: border-box; 
+}
+
+
+#btn-send {
+  margin-top: 20px;
+  background-color: #333; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+ /* (5) Footer Area  */
+
+footer {
+  background-color: #1a1e23;   
+  color: #fff;                 
+  padding: 60px 20px 20px;     
+  display: flex;               
+  flex-direction: column;      
+  align-items: center;          
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 30px;          
+}
+
+.footer-nav {
+  display: flex;               
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.footer-nav li {
+  margin: 0 15px;              
+}
+
+.footer-nav a {
+  color: #a0b0c0;               
+  text-decoration: none;
+  font-size: 0.8rem;
+}
+
+.social-icons {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+}
+
+.copyright {
+  font-size: 0.7rem;
+  color: #666;                  
+  border-top: 1px solid #333;  
+  width: 100%;
+  padding-top: 20px;
+}
+
